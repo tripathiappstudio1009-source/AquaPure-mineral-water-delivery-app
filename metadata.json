@@ -1,0 +1,6 @@
+{
+  "name": "AquaPure Water Delivery",
+  "description": "Mineral water supply and 20L can delivery with empty can swap, security deposit management, instant & scheduled delivery, and live dispatch tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
